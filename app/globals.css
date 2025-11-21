@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-background text-white antialiased;
+  background-image:
+    radial-gradient(circle at 15% 15%, rgba(155, 102, 255, 0.12), transparent 40%),
+    radial-gradient(circle at 85% 35%, rgba(74, 215, 255, 0.18), transparent 45%),
+    radial-gradient(circle at 50% 70%, rgba(255, 122, 214, 0.12), transparent 50%);
+  background-color: #04040a;
+  min-height: 100vh;
+}
+
+a {
+  @apply text-accent-blue hover:text-accent-purple transition-colors;
+}
